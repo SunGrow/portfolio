@@ -13,6 +13,14 @@
       "dest": "https://uberstickfight.vercel.app/stickfight/$1"
     },
     {
+      "src": "/slamsystemsmiro",
+      "dest": "https://slamsystemsmiro.vercel.app/slamsystemsmiro"
+    },
+    {
+      "src": "/slamsystemsmiro/(.*)",
+      "dest": "https://slamsystemsmiro.vercel.app/slamsystemsmiro/$1"
+    },
+    {
       "handle": "filesystem"
     }
   ]
